@@ -1,8 +1,8 @@
-# Meu Navegador — versões
+# Blackout — versões
 
 Navegador para Windows 10 e 11 com foco em privacidade, desempenho e personalização.
 
-**Para instalar:** baixe `Instalar-MeuNavegador.exe` na [versão mais recente](../../releases/latest) e execute.
+**Para instalar:** baixe `Instalar-Blackout.exe` na [versão mais recente](../../releases/latest) e execute.
 Como o programa não tem certificado pago, o Windows pode mostrar "O Windows protegeu o computador":
 clique em **Mais informações** e em **Executar assim mesmo**.
 
