@@ -35,6 +35,7 @@ Em toda conexão, o serviço do outro lado enxerga o seu endereço IP. Cada serv
 | Para manter o bloqueador atualizado | Os mantenedores das listas: EasyList, AdGuard, uBlock Origin, HaGeZi, Peter Lowe e URLhaus |
 | Para procurar versões novas (cópias instaladas pelo instalador) | GitHub |
 | Ao instalar extensões | Chrome Web Store (Google) |
+| Ao pedir a tradução de uma página ou de um texto selecionado | Google Tradutor, que recebe o endereço da página ou o texto |
 | Ao usar a guia Tor | A rede Tor |
 | Ao baixar um torrent | Rastreadores e outros participantes do torrent |
 | Ao usar o cofre de senhas | O servidor AegisVault cujo endereço você informar |
