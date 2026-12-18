@@ -5,13 +5,15 @@
 
 ---
 
-## Downloads Diretos (Última Versão)
+## Downloads (Última Versão)
+
+Baixe pelo site oficial: **[blackoutweb.amplificagroup.com](https://blackoutweb.amplificagroup.com/)**. Os links abaixo são do site.
 
 | Plataforma | Arquitetura / Tipo | Download |
 | :--- | :--- | :--- |
-| **Windows 64-bit** | Windows 10 / 11 (x64) · Instalador único | [**Baixar `Instalar-Blackout.exe`**](https://github.com/WerikoEntusiasta/meu-navegador-versoes/releases/latest/download/Instalar-Blackout.exe) |
-| **Windows 32-bit** | Windows 10 / 11 (x86) · Instalador único | [**Baixar `Instalar-Blackout-x86.exe`**](https://github.com/WerikoEntusiasta/meu-navegador-versoes/releases/latest/download/Instalar-Blackout-x86.exe) |
-| **Linux** | Instalador bash (`.sh`) | [**Baixar `Instalar-Blackout-Linux.sh`**](https://github.com/WerikoEntusiasta/meu-navegador-versoes/releases/latest/download/Instalar-Blackout-Linux.sh) |
+| **Windows 64-bit** | Windows 10 / 11 (x64) · Instalador único | [**Baixar `Instalar-Blackout.exe`**](https://blackoutweb.amplificagroup.com/downloads/Instalar-Blackout-Site.exe) |
+| **Windows 32-bit** | Windows 10 / 11 (x86) · Instalador único | [**Baixar `Instalar-Blackout-x86.exe`**](https://blackoutweb.amplificagroup.com/downloads/Instalar-Blackout-x86-Site.exe) |
+| **Linux** | Instalador bash (`.sh`) | [**Baixar `Instalar-Blackout-Linux.sh`**](https://blackoutweb.amplificagroup.com/downloads/Instalar-Blackout-Linux-Site.sh) |
 | **macOS** | Apple Silicon & Intel (`.dmg`) | *Em breve nas [Releases](https://github.com/WerikoEntusiasta/meu-navegador-versoes/releases)* |
 
 > Todo pacote e plugin oficial é verificado por **assinatura criptográfica RSA e hash SHA-256** antes de ser aplicado no seu computador.
